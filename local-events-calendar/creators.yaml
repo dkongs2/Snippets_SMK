@@ -1,0 +1,21 @@
+# Content creators to follow for local events
+# Add your creators here. The ingestion pipeline will scrape them daily.
+
+creators:
+  # Email newsletters
+  # - name: "Local Food Blog"
+  #   platform: email
+  #   config:
+  #     senderAddress: "newsletter@localfoodblog.com"
+
+  # Instagram accounts
+  # - name: "City Events"
+  #   platform: instagram
+  #   config:
+  #     handle: "city_events"
+
+  # TikTok accounts
+  # - name: "Weekend Finds"
+  #   platform: tiktok
+  #   config:
+  #     handle: "weekend_finds"
